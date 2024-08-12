@@ -6,7 +6,7 @@ Pulling from https://www.drupal.org/docs/develop/theming-drupal/using-single-dir
 2. Create a directory for the component name, going to use UI Suite USWDS logo. See [logo.component.yml](https://git.drupalcode.org/project/ui_suite_uswds/-/blob/4.0.x/components/logo/logo.component.yml?ref_type=heads)
 3. The name of the directory must match the component name, example `chip.component.yml`
 4. In the component.yml file you can add what props and slots are needed for your component.
-``
+```
 name: Logo
 description: 'Site logo.'
 group: Layout
@@ -25,7 +25,7 @@ props:
       title: Logo
       description: 'Expect absolute or relative URL.'
       $ref: 'ui-patterns://string'
-``
+```
 Note: The $ref is specific to UI Patterns not SDC. At this time not any documentation for the list of $refs but would look UI Suite USWDS for examples.
 
 5. The twig template must also match component name, example `logo.twig`
