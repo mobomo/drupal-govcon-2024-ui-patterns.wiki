@@ -1,7 +1,6 @@
-[Home](https://github.com/mobomo/drupal-govcon-2024-ui-patterns/wiki)
-
 ## Overview
 
+* [Home](https://github.com/mobomo/drupal-govcon-2024-ui-patterns/wiki)
 * [Patterns Library](https://github.com/mobomo/drupal-govcon-2024-ui-patterns/wiki/Patterns-Library)
 * [UI Styles](https://github.com/mobomo/drupal-govcon-2024-ui-patterns/wiki/UI-Styles)
 
