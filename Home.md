@@ -4,11 +4,13 @@ Here we will demonstrate some of the functionality behind Ui Patterns with some 
 
 ![UI Suite archirtecture 1](https://github.com/user-attachments/assets/817d5d98-7fb1-4865-8048-743cb2489539)
 
-> Define and expose self-contained UI patterns as Drupal plugins and use them seamlessly in Drupal development and
-> site-building.
->
-> Also called "components", UI patterns are reusable, nestable, guided by clear standards, and can be assembled
-> together to build any number of applications.
+> "The gap between the themers and the site builders has to be reduced. Too much PHP code (custom plugins, events, hooks preprocess, hooks alter...) is produced by the back-end developers, on each projects, to fill this gap.
+Moreover, if this PHP code is not fully provided, the themer may need to overcompensate, adapting its work to provide peculiar markup or abusing templates overriding and suggestions mechanisms.
+It was an issue when we were implementing plain dull mockups. This is even more the case today with new norms and approaches like Design Systems.
+So, we are finding and creating Drupal modules to cover all the parts (components, styles helpers/utilities, layout systems, examples pages...) of a design system, while:
+letting the themer owns and drives the implementation, easily declaring YAML files from the theme folder
+exposing this implementation directly to the site building, in Drupal backoffice (layout builder, manage display, views, blocks, flags...), as configurable plugins
+for specific business cases, exposing this implementation to the back-end developer as a nice and robust API"
 
 ## Resources <a name="resources"></a>
 
