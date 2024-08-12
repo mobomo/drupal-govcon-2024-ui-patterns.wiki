@@ -4,6 +4,8 @@ Here we will demonstrate some of the functionality behind Ui Patterns with some 
 
 ![UI Suite archirtecture 1](https://github.com/user-attachments/assets/817d5d98-7fb1-4865-8048-743cb2489539)
 
+## UI Patterns Manifesto
+
 The gap between the themers and the site builders has to be reduced. Too much PHP code (custom plugins, events, hooks preprocess, hooks alter...) is produced by the back-end developers, on each projects, to fill this gap.
 
 Moreover, if this PHP code is not fully provided, the themer may need to overcompensate, adapting its work to provide peculiar markup or abusing templates overriding and suggestions mechanisms.
