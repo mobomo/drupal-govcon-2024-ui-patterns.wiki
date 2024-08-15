@@ -22,7 +22,7 @@ Before getting started we created a new content type "Layout Builder". Added 2 f
 
 4. Adding "Header" to the first slot and "Content" to the 2nd.
 
-5. Go to https://drupal-govcon-2024-ui-patterns.ddev.site/node/14 to see an example page using the component.
+5. Go to https://drupal-govcon-2024-ui-patterns.ddev.site/node/15 to see an example page using the component.
 
 <img width="990" alt="Screenshot 2024-08-06 at 2 52 16 PM" src="https://github.com/user-attachments/assets/e53d9571-e370-486d-afee-73bb03d9891c">
 
